@@ -1,0 +1,93 @@
+:root {
+  --bg-color: #f4f4f4;
+  --text-color: #333;
+  --accent-color: #004080;
+  --card-bg: #fff;
+}
+
+body.dark-mode {
+  --bg-color: #121212;
+  --text-color: #eee;
+  --accent-color: #90caf9;
+  --card-bg: #1e1e1e;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+header, footer {
+  background-color: var(--accent-color);
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  position: relative;
+}
+
+#theme-toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 6px 12px;
+  background-color: white;
+  color: var(--accent-color);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+nav {
+  background-color: #e0e0e0;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: var(--accent-color);
+  font-weight: bold;
+}
+
+section {
+  padding: 20px;
+  margin: 10px;
+  background-color: var(--card-bg);
+  border-radius: 8px;
+}
+
+ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+.project, .blog {
+  background-color: #eef;
+  padding: 15px;
+  margin: 10px 0;
+  border-left: 5px solid var(--accent-color);
+  border-radius: 6px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+}
+
+form input, form textarea, form button {
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  background-color: var(--accent-color);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
